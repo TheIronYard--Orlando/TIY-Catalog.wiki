@@ -10,6 +10,8 @@ Welcome to the TIY-Catalog wiki!
 * A user can view thumbnails so that they can view product picture and price.
 * A user can choose options so that they can customize product.
 * Layout can change so that users can view on different devices. 
+
 #### rpgl Stretch
 
 * A user can specify options so that they can customize the order. 
+* A user can change picture so that they can see more pictures. 
