@@ -7,7 +7,7 @@ Welcome to the TIY-Catalog wiki!
 
 ### Responsive Product Grid Layout
 
-* A user can view thumbnails so that they can view product picture and price.
+* A user can view thumbnails so that they can view product, picture, and price.
 * A user can choose options so that they can customize product.
 * Layout can change so that users can view on different devices. 
 
