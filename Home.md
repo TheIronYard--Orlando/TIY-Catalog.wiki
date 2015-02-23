@@ -19,7 +19,7 @@ Welcome to the TIY-Catalog wiki!
 
 ### View mode switch --> products.html : Sam Kauffman, Carolina Powers, Garrett Graham
 
-## Gid layout
+#### Gid layout
 
 "user can toggle between a list view and grid view so the user can decide how they prefer to shop"
 
@@ -31,7 +31,7 @@ Welcome to the TIY-Catalog wiki!
 
 "for each product, the user will see the product image, product name, product price, product description, and a button that adds product to the shopping cart"
 
-## List Layout
+#### List Layout
 
 "the user will see one product per row"
 
